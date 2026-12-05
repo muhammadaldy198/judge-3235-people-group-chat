@@ -4,4 +4,4 @@
 [![Rank](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/muhammadaldy198/judge-3235-people-group-chat/rank.svg)](https://make.fun/c/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)
 [![Reward](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/muhammadaldy198/judge-3235-people-group-chat/reward.svg)](https://make.fun/c/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)
 
-A one-line group chat name, written to `/output/entry.txt` by `main.py`.
+A name for the group chat between you and the judge, wondering why 3,235 people are suddenly in it.
